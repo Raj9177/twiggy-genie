@@ -57,5 +57,4 @@ Run `npx tsx evals/run_evals.ts` with `GOOGLE_GENERATIVE_AI_API_KEY` set:
 
 ## Live URLs
 - **Genie Web App:** https://twiggy-genie-gilt-alpha.vercel.app
-- **API Base URL (`POST /api/eval/token`):** `https://twiggy-genie-tjwa.onrender.com`
-- **MCP Endpoint (`POST` with `Authorization: Bearer <token>`):** `https://twiggy-genie-tjwa.onrender.com/mcp`
+
